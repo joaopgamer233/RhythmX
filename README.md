@@ -1,6 +1,6 @@
 # RhythmX
 ![Status](https://img.shields.io/badge/Status-Developing-orange?style=for-the-badge)
-![Version](https://img.shields.io/badge/Version-0.1.0-blue?style=for-the-badge)
+![Version](https://img.shields.io/badge/Version-0.3.0-blue?style=for-the-badge)
 ![JavaScript](https://img.shields.io/badge/JavaScript-Powered-yellow?style=for-the-badge&logo=javascript)
 ![Python](https://img.shields.io/badge/Python-Integrated-blue?style=for-the-badge&logo=python)
 ![Platform](https://img.shields.io/badge/Platform-PC-lightgrey?style=for-the-badge)
